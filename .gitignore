@@ -1,0 +1,11 @@
+@"
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+*.pem
+*.key
+.vscode/
+"@ | Set-Content .gitignore
